@@ -1,0 +1,100 @@
+html {
+  box-sizing: border-box;
+}
+
+body {
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Orbitron', sans-serif;
+  color: rgb(206, 168, 168);
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  text-align: center;
+}
+
+main {
+  border-radius: 16px;
+  background: rgba(20, 0, 40, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 30px rgba(135, 88, 255, 0.4), 0 4px 30px rgba(0, 0, 0, 0.6);
+  margin: 50px auto;
+  width: 400px;
+  padding: 32px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Galaxy theme cards */
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  padding: 10px 16px;
+  border-radius: 8px;
+  width: 350px;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.card:nth-child(4n + 1) {
+  background: linear-gradient(135deg, #5f72bd, #9b23ea);
+}
+
+.card:nth-child(4n + 2) {
+  background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+.card:nth-child(4n + 3) {
+  background: linear-gradient(135deg, #3a1c71, #d76d77);
+}
+
+/* White buttons with glow */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  background-color: white;
+  color: #1a1a1a;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #eaeaea;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+}
+
+#tasks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.task-input {
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  width: 60%;
+  font-size: 14px;
+}
