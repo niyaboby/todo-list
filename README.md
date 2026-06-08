@@ -20,9 +20,7 @@ A simple and responsive task management application built using HTML, CSS, and J
 
 This project was developed to practice fundamental front-end development concepts, including DOM manipulation, event handling, and dynamic user interface updates using vanilla JavaScript.
 
-## Preview
 
-![Todo List Screenshot](./screenshot.png)
 
 ## Installation
 
