@@ -1,4 +1,4 @@
-import Input from './input.jsx'
+import Input from './Input.jsx'
 import Card from './Card.jsx'
 import { useEffect, useState } from 'react'
 import { Await } from 'react-router-dom';
@@ -63,12 +63,12 @@ const Task = () => {
         {
           TaskList.map((task) => {
             return (
-              <Card props={task} onDelete={handleDelete} />
+              <Card key={task.id} props={task} onDelete={handleDelete} />
             );
           })}
 
       </div>
-    </> //fragmrent
+    </>
   )
 
 
@@ -78,4 +78,3 @@ const Task = () => {
 
 
 export default Task
-
