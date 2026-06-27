@@ -1,8 +1,7 @@
-
 const Card=({props,onDelete})=>{
     return(
         <>
-        <div className="card" key={props.id}>
+        <div className="card">
            <p>{props.text}</p>
         <button
 
